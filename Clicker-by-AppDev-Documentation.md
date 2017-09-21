@@ -1,4 +1,4 @@
-Welcome to Clicker by AppDev! Below you can find our project's documentation.
+Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can find our project's documentation.
 
 ## Table of Contents
   * [App Design](#app-design)
@@ -80,4 +80,3 @@ _submitting to the App Store_
 * [goals for the week, should be finishing the polish]
 
 [Back to top ^](#)
-
