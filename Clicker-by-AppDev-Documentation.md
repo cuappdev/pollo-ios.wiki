@@ -49,6 +49,9 @@ Experience here.
 #### Other Classes
 
 #### External Services
+ * [Socket.io](https://github.com/socketio/socket.io-client-swift)
+ * [SnapKit](http://snapkit.io/docs/)
+ * [Fabric](https://get.fabric.io/?utm_campaign=discover&utm_medium=natural)
 
 [Back to top ^](#)
 
