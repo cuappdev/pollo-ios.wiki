@@ -24,13 +24,14 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 ### App Design
 
 #### Objective
-Objective here.
+Connect professors and students unlike EVER before. 
 
 #### Audience
-Audience here.
+The Clicker app is a two-sided application. On one side, students will be using the app to respond to questions in class, while on the other side professors will be asking questions in class.
 
 #### Experience
-Experience here.
+Experience here
+
 
 [Back to top ^](#)
 
@@ -39,47 +40,43 @@ Experience here.
 ### Technical
 
 #### Models
-
+* User
+	*ID/NetID
+	*Classes: [Class] - Array of classes that user is either a student/professor in
+	*Name : String name of each user
+	*Sessions: [Session] - Array of live/past sessions
+ * Class 
+	* ID
+            * Professors: [Users] - Array of user objects representing the users who are professors
+	* Students: [Users] - Array of user objects representing the users who are students
+	* Class Name/Code: String - e.g. “CS 2110 - Obj Oriented Programming...”
+ * Session
+	* Question
+	* Type
+	* Answers
+	* Correct Answers
+	* Time Limit 
+	* Number of Responses
 
 #### Views
+ * CourseTableViewCell: Used in the HomeViewController to display a current course.
+ * SessionTableViewCell: Used in the CourseViewController to display a past session. 
 
 #### Controllers
-
+ * TabBarController: Used to implement a tab bar navigation flow.
+ * LoginViewController: Used to allow users (students and professors) to login.
+ * HomeViewController: Used to display all live sessions and current courses. 
+ * CourseViewController: Used to display all past sessions for a given course.
+ * LiveSessionViewController: Used to answer questions in class. Includes question, answers, timer, submit, etc. 
 
 #### Other Classes
+ * Lecture Socket Delegate: Incoming and outgoing lecture messages
 
 #### External Services
- * [Socket.io](https://github.com/socketio/socket.io-client-swift)
- * [SnapKit](http://snapkit.io/docs/)
- * [Fabric](https://get.fabric.io/?utm_campaign=discover&utm_medium=natural)
+ * [Socket.io](https://github.com/socketio/socket.io-client-swift): Use to manage sockets.
+ * [SnapKit](http://snapkit.io/docs/): Used for some AutoLayout magic.
+ * [Fabric](https://get.fabric.io/?utm_campaign=discover&utm_medium=natural): Used to track every move of our users. 
 
-[Back to top ^](#)
-
----
-
-### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-
-#### Week 1
-_planning your app_
-
-
-#### Week 2
-_finishing a usable build_
-
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish]
+Check out [Issues](https://github.com/cuappdev/clicker-ios/issues) to see what we are working on!
 
 [Back to top ^](#)
