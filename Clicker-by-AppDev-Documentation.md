@@ -11,13 +11,6 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
     * [Controllers](#controllers)
     * [Other Classes](#other-classes)
     * [External Services](#external-services)
-  * [MVP Milestones](#mvp-milestones)
-    * [Week 1](#week-1)
-    * [Week 2](#week-2)
-    * [Week 3](#week-3)
-    * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
 
 ---
 
@@ -31,7 +24,6 @@ The Clicker app is a two-sided application. On one side, students will be using 
 
 #### Experience
 Experience here
-
 
 [Back to top ^](#)
 
