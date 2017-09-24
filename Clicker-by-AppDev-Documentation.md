@@ -73,7 +73,7 @@ Experience here
  * Lecture Socket Delegate: Incoming and outgoing lecture messages
 
 #### External Services
- * [Socket.io](https://github.com/socketio/socket.io-client-swift): Use to manage sockets.
+ * [Socket.io](https://github.com/socketio/socket.io-client-swift): Used to manage sockets.
  * [SnapKit](http://snapkit.io/docs/): Used for some AutoLayout magic.
  * [Fabric](https://get.fabric.io/?utm_campaign=discover&utm_medium=natural): Used to track every move of our users. 
 
