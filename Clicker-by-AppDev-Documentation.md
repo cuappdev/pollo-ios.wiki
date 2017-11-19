@@ -75,10 +75,12 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 | name       | String | Organization name.                      |
 
 ### Views
+
  * CourseTableViewCell: Used in the HomeViewController to display a current course.
  * SessionTableViewCell: Used in the CourseViewController to display a past session. 
 
 ### Controllers
+
  * TabBarController: Used to implement a tab bar navigation flow.
  * LoginViewController: Used to allow users (students and professors) to login.
  * HomeViewController: Used to display all live sessions and current courses. 
@@ -86,9 +88,11 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
  * LiveSessionViewController: Used to answer questions in class. Includes question, answers, timer, submit, etc. 
 
 ### Other Classes
+
  * Lecture Socket Delegate: Incoming and outgoing lecture messages
 
 ### External Services
+
  * [Socket.io](https://github.com/socketio/socket.io-client-swift): Used to manage sockets.
  * [SnapKit](http://snapkit.io/docs/): Used for some AutoLayout magic.
  * [Fabric](https://get.fabric.io/?utm_campaign=discover&utm_medium=natural): Used to track every move of our users. 
