@@ -34,10 +34,10 @@ Experience here
 #### Models
 * User
 	* ID : _String_ - A unique identifier for each user.
-        * NetId : _String_ - A unique, university generated identifier for each user.
-        * Courses: _[Course]_ - Array of courses that a user is either a student/professor in.
-        * Name : _String_ - String name of each user
-        * Lectures: _[Lecture]_ - Array of lectures a user has participated in.
+	* NetId : _String_ - A unique, university generated identifier for each user.
+	* Courses: _[Course]_ - Array of courses that a user is either a student/professor in.
+	* Name : _String_ - String name of each user
+	* Lectures: _[Lecture]_ - Array of lectures a user has participated in.
  * Class 
 	* ID
             * Professors: [Users] - Array of user objects representing the users who are professors
