@@ -11,7 +11,7 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 
 ### Models
 
-####User
+#### User
 
 | Name     | Type      | Description                                            |
 |----------|-----------|--------------------------------------------------------|
