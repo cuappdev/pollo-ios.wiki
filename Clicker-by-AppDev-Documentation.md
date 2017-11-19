@@ -17,14 +17,20 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 |----------|-----------|--------------------------------------------------------|
 | id       | String    | Unique identifier for each user.                       |
 | netID    | String    | Unique, university-generated identifier for each user. |
-| name     | String    | Name of each user.                                     |
+| name     | String    | User name (full name).                                     |
 | courses  | [Course]  | Courses that a user is either a student/professor in.  |
 | lectures | [Lecture] | Lectures that a user has participated in.              |
- * Class 
-	* ID
-            * Professors: [Users] - Array of user objects representing the users who are professors
-	* Students: [Users] - Array of user objects representing the users who are students
-	* Class Name/Code: String - e.g. “CS 2110 - Obj Oriented Programming...”
+
+#### Class 
+
+| Name       | Type   | Description                             |
+|------------|--------|-----------------------------------------|
+| id         | String | Unique identifier for each course.      |
+| name       | String | Course name.                            |
+| term       | String | Course term.                            |
+| professors | [User] | Professors who teach the course.        |
+| students   | [User] | Students who participate in the course. |
+
  * Session
 	* Question
 	* Type
