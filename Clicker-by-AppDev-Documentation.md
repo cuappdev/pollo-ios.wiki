@@ -15,9 +15,9 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 
 | Name     | Type      | Description                                            |
 |----------|-----------|--------------------------------------------------------|
-| id       | String    | Unique identifier for each user.                       |
+| id       | String    | Unique identifier.                                     |
 | netID    | String    | Unique, university-generated identifier for each user. |
-| name     | String    | User name (full name).                                     |
+| name     | String    | User name (full name).                                 |
 | courses  | [Course]  | Courses that a user is either a student/professor in.  |
 | lectures | [Lecture] | Lectures that a user has participated in.              |
 
@@ -25,7 +25,7 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 
 | Name       | Type   | Description                             |
 |------------|--------|-----------------------------------------|
-| id         | String | Unique identifier for each course.      |
+| id         | String | Unique identifier.                      |
 | name       | String | Course name.                            |
 | term       | String | Course term.                            |
 | professors | [User] | Professors who teach the course.        |
