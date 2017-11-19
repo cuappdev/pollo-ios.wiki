@@ -51,17 +51,28 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 
 #### Option
 
-
+| Name        | Type   | Description                                   |
+|-------------|--------|-----------------------------------------------|
+| id          | String | Unique identifier.                            |
+| description | String | Choice presented / to be presented to a user. |
 
 #### Answer
 
+| Name             | Type     | Description                                         |
+|------------------|----------|-----------------------------------------------------|
+| id               | String   | Unique identifier.                                  |
+| question         | String   | Question id.                                        |
+| answerer         | String   | User id.                                            |
+| type             | String   | Type of answer (SINGLE_RESPONSE, MULTIPLE_RESPONSE) |
+| multipleResponse | [String] | Choices submitted by a user.                        |
+| singleResponse   | String   | Choice submitted by a user.                         |
 
 #### Organization
 
-
-
-
-
+| Name       | Type   | Description                             |
+|------------|--------|-----------------------------------------|
+| id         | String | Unique identifier.                      |
+| name       | String | Organization name.                      |
 
 ### Views
  * CourseTableViewCell: Used in the HomeViewController to display a current course.
