@@ -21,7 +21,7 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 | courses  | [Course]  | Courses that a user is either a student/professor in.  |
 | lectures | [Lecture] | Lectures that a user has participated in.              |
 
-#### Class 
+#### Course 
 
 | Name       | Type   | Description                             |
 |------------|--------|-----------------------------------------|
@@ -31,13 +31,37 @@ Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can 
 | professors | [User] | Professors who teach the course.        |
 | students   | [User] | Students who participate in the course. |
 
- * Session
-	* Question
-	* Type
-	* Answers
-	* Correct Answers
-	* Time Limit 
-	* Number of Responses
+#### Lecture 
+
+| Name      | Type       | Description                                     |
+|-----------|------------|-------------------------------------------------|
+| id        | String     | Unique identifier.                              |
+| dateTime  | String     | Start date and time of the lecture.             |
+| questions | [Question] | Questions asked / to be asked during a lecture. |
+
+#### Question
+
+| Name    | Type     | Description                                                         |
+|---------|----------|---------------------------------------------------------------------|
+| id      | String   | Unique identifier.                                                  |
+| text    | String   | Question asked / to be asked.                                       |
+| type    | String   | Type of questions (FREE_RESPONSE, MULTIPLE_CHOICE, MULTIPLE_ANSWER) |
+| options | [Option] | Choices presented / to be presented to answer a question.           |
+| answer  | String   | Correct answer to the question.                                     |
+
+#### Option
+
+
+
+#### Answer
+
+
+#### Organization
+
+
+
+
+
 
 ### Views
  * CourseTableViewCell: Used in the HomeViewController to display a current course.
