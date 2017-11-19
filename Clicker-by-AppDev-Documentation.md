@@ -1,39 +1,17 @@
 Welcome to Clicker by [Cornell AppDev](http://cornellappdev.com)! Below you can find our project's documentation.
 
 ## Table of Contents
-  * [App Design](#app-design)
-    * [Objective](#objective)
-    * [Audience](#audience)
-    * [Experience](#experience)
-  * [Technical](#technical)
-    * [Models](#models)
-    * [Views](#views)
-    * [Controllers](#controllers)
-    * [Other Classes](#other-classes)
-    * [External Services](#external-services)
+  * [Models](#models)
+  * [Views](#views)
+  * [Controllers](#controllers)
+  * [Other Classes](#other-classes)
+  * [External Services](#external-services)
 
 ---
 
-### App Design
+### Models
 
-#### Objective
-Connect professors and students unlike EVER before. 
-
-#### Audience
-The Clicker app is a two-sided application. On one side, students will be using the app to respond to questions in class, while on the other side professors will be asking questions in class.
-
-#### Experience
-Experience here
-
-[Back to top ^](#)
-
----
-
-### Technical
-
-#### Models
-
-**User**
+####User
 
 | Name     | Type      | Description                                            |
 |----------|-----------|--------------------------------------------------------|
@@ -55,21 +33,21 @@ Experience here
 	* Time Limit 
 	* Number of Responses
 
-#### Views
+### Views
  * CourseTableViewCell: Used in the HomeViewController to display a current course.
  * SessionTableViewCell: Used in the CourseViewController to display a past session. 
 
-#### Controllers
+### Controllers
  * TabBarController: Used to implement a tab bar navigation flow.
  * LoginViewController: Used to allow users (students and professors) to login.
  * HomeViewController: Used to display all live sessions and current courses. 
  * CourseViewController: Used to display all past sessions for a given course.
  * LiveSessionViewController: Used to answer questions in class. Includes question, answers, timer, submit, etc. 
 
-#### Other Classes
+### Other Classes
  * Lecture Socket Delegate: Incoming and outgoing lecture messages
 
-#### External Services
+### External Services
  * [Socket.io](https://github.com/socketio/socket.io-client-swift): Used to manage sockets.
  * [SnapKit](http://snapkit.io/docs/): Used for some AutoLayout magic.
  * [Fabric](https://get.fabric.io/?utm_campaign=discover&utm_medium=natural): Used to track every move of our users. 
