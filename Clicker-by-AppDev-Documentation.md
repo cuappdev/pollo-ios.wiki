@@ -32,6 +32,8 @@ Experience here
 ### Technical
 
 #### Models
+
+**User**
 | Name     | Type      | Description                                            |
 |----------|-----------|--------------------------------------------------------|
 | id       | String    | Unique identifier for each user.                       |
