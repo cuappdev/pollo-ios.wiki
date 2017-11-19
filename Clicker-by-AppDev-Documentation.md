@@ -34,6 +34,7 @@ Experience here
 #### Models
 
 **User**
+
 | Name     | Type      | Description                                            |
 |----------|-----------|--------------------------------------------------------|
 | id       | String    | Unique identifier for each user.                       |
