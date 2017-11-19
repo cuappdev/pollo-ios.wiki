@@ -32,14 +32,13 @@ Experience here
 ### Technical
 
 #### Models
-* User
-     | Name     | Type      | Description                                            |
-     |----------|-----------|--------------------------------------------------------|
-     | id       | String    | Unique identifier for each user.                       |
-     | netID    | String    | Unique, university-generated identifier for each user. |
-     | name     | String    | Name of each user.                                     |
-     | courses  | [Course]  | Courses that a user is either a student/professor in.  |
-     | lectures | [Lecture] | Lectures that a user has participated in.              |
+| Name     | Type      | Description                                            |
+|----------|-----------|--------------------------------------------------------|
+| id       | String    | Unique identifier for each user.                       |
+| netID    | String    | Unique, university-generated identifier for each user. |
+| name     | String    | Name of each user.                                     |
+| courses  | [Course]  | Courses that a user is either a student/professor in.  |
+| lectures | [Lecture] | Lectures that a user has participated in.              |
  * Class 
 	* ID
             * Professors: [Users] - Array of user objects representing the users who are professors
